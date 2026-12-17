@@ -1,0 +1,196 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f7;
+    color: #15354c;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #647785;
+    margin-bottom: 30px;
+}
+
+/* PAINEL PRINCIPAL */
+
+.painel {
+    background-color: #0b2233;
+    padding: 6px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+
+/* QUADRADOS */
+
+.quadrado {
+    background-color: #14334a;
+    border: 1px solid #203d52;
+    border-radius: 5px;
+    min-width: 0;
+    height: 120px;
+    padding: 10px;
+    display: flex;
+}
+
+/* CAIXINHAS COLORIDAS */
+
+.caixa {
+    height: 21px;
+    width: 23px;
+    flex-shrink: 0;
+    border-radius: 3px;
+}
+
+.azul-claro {
+    background-color: #8acbfa;
+}
+
+.azul-medio {
+    background-color: #51a9e9;
+}
+
+.azul-escuro-medio {
+    background-color: #3484ca;
+}
+
+.azul-escuro {
+    background-color: #245f9b;
+}
+
+.branco {
+    background-color: #ffffff;
+}
+
+/* QUADRADO 1: LINHA NO INÍCIO */
+
+.quadrado-1 {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+/* QUADRADO 2: COLUNA INVERTIDA */
+
+.quadrado-2 {
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+/* QUADRADO 3: COLUNA NORMAL */
+
+.quadrado-3 {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* QUADRADO 4: CENTRALIZADO */
+
+.quadrado-4 {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+/* QUADRADO 5: FINAL DA LINHA E DA COLUNA */
+
+.quadrado-5 {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/* QUADRADO 6: TAMANHOS DIFERENTES */
+
+.quadrado-6 {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.quadrado-6 .caixa:nth-child(1) {
+    width: 23px;
+}
+
+.quadrado-6 .caixa:nth-child(2) {
+    width: 47px;
+}
+
+.quadrado-6 .caixa:nth-child(3) {
+    width: 23px;
+}
+
+.quadrado-6 .caixa:nth-child(4) {
+    width: 23px;
+}
+
+/* QUADRADO 7: ALINHAMENTO CENTRAL */
+
+.quadrado-7 {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* QUADRADO 8: QUEBRA DE LINHA */
+
+.quadrado-8 {
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.quadrado-8 .caixa {
+    width: 43%;
+    height: 40px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    margin-top: 20px;
+    color: #647785;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .painel {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quadrado {
+        height: 120px;
+    }
+}
+
+@media (max-width: 350px) {
+    .painel {
+        grid-template-columns: 1fr;
+    }
+}
